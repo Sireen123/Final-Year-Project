@@ -1,0 +1,16 @@
+flask
+flask-cors
+pandas
+scikit-learn
+joblib
+keras
+Markdown
+numpy
+pandas
+requests
+scikit-learn
+scipy
+tensorboard
+tensorboard-data-server
+tensorflow
+google-generativeai
